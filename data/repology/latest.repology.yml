@@ -1,28 +1,4 @@
 - repo: aur
-  srcname: eilmeldung-git
-  binname: eilmeldung-git
-  visiblename: eilmeldung-git
-  version: r283.01c760a
-  origversion: r283.01c760a-4
-  status: rolling
-  summary: a TUI RSS reader based on the news-flash library
-  maintainers:
-    - christo-auer@aur
-  licenses:
-    - GPL-3.0-or-later
-- repo: pkgsrc_2026_3
-  srcname: news/eilmeldung
-  binname: eilmeldung
-  visiblename: news/eilmeldung
-  version: 1.8.1
-  origversion: null
-  status: outdated
-  summary: TUI RSS reader based on the news-flash library
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - news
-- repo: aur
   srcname: eilmeldung
   binname: eilmeldung
   visiblename: eilmeldung
@@ -46,6 +22,30 @@
     - christo-auer@aur
   licenses:
     - GPL-3.0-or-later
+- repo: aur
+  srcname: eilmeldung-git
+  binname: eilmeldung-git
+  visiblename: eilmeldung-git
+  version: r283.01c760a
+  origversion: r283.01c760a-4
+  status: rolling
+  summary: a TUI RSS reader based on the news-flash library
+  maintainers:
+    - christo-auer@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: eilmeldung
+  visiblename: eilmeldung
+  version: 1.10.1
+  origversion: null
+  status: newest
+  summary: Feature-rich TUI RSS reader based on the news-flash library
+  maintainers:
+    - christo-auer@github
+    - rachitverma1122+nixpkgs@gmail.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: eilmeldung
   visiblename: eilmeldung
@@ -63,6 +63,18 @@
   binname: eilmeldung
   visiblename: news/eilmeldung
   version: 1.5.4
+  origversion: null
+  status: outdated
+  summary: TUI RSS reader based on the news-flash library
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - news
+- repo: pkgsrc_2026_3
+  srcname: news/eilmeldung
+  binname: eilmeldung
+  visiblename: news/eilmeldung
+  version: 1.8.1
   origversion: null
   status: outdated
   summary: TUI RSS reader based on the news-flash library
