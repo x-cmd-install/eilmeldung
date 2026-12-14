@@ -14,13 +14,13 @@ x install eilmeldung
 
 ## Code insight
 
-Total: **26,327** lines of code across **445** files in the top 5 languages.
+Total: **26,382** lines of code across **445** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,288 | 283 | 2,764 | 84 |
+| Rust | 18,341 | 283 | 2,771 | 84 |
 | Yaml | 7,461 | 28 | 14 | 352 |
-| Toml | 405 | 78 | 43 | 4 |
+| Toml | 407 | 78 | 44 | 4 |
 | Nix | 141 | 3 | 25 | 4 |
 | Ruby | 19 | 0 | 6 | 1 |
 
@@ -32,7 +32,7 @@ Total: **26,327** lines of code across **445** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.10.1` (2026-11-11)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-14
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **26,327** lines of code across **445** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 220 · **Open PRs**: 1 · **Closed issues**: 144 · **Open issues**: 2 · **Commits**: 830
+- **Releases**: 75 · **Merged PRs**: 222 · **Open PRs**: 1 · **Closed issues**: 144 · **Open issues**: 2 · **Commits**: 831
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 21 | 1 | 6 | 1 | 15 |
-| last60d | 2026-10-14 | 3 | 32 | 1 | 13 | 2 | 38 |
-| 90d | 2026-09-14 | 5 | 39 | 1 | 19 | 2 | 53 |
-| last180d | 2026-06-16 | 13 | 74 | 1 | 28 | 2 | 133 |
-| 360d | 2025-12-18 | 74 | 220 | 1 | 144 | 2 | 555 |
-| last720d | 2024-12-23 | 75 | 220 | 1 | 144 | 2 | 830 |
+| 30d | 2026-11-14 | 0 | 23 | 1 | 6 | 1 | 16 |
+| last60d | 2026-10-15 | 3 | 33 | 1 | 13 | 2 | 39 |
+| 90d | 2026-09-15 | 5 | 41 | 1 | 18 | 2 | 54 |
+| last180d | 2026-06-17 | 13 | 74 | 1 | 27 | 2 | 134 |
+| 360d | 2025-12-19 | 71 | 222 | 1 | 142 | 2 | 556 |
+| last720d | 2024-12-24 | 75 | 222 | 1 | 144 | 2 | 831 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:18:26Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:08:58Z._
