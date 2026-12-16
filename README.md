@@ -14,13 +14,13 @@ x install eilmeldung
 
 ## Code insight
 
-Total: **26,388** lines of code across **445** files in the top 5 languages.
+Total: **26,618** lines of code across **446** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,347 | 283 | 2,771 | 84 |
+| Rust | 18,567 | 287 | 2,797 | 85 |
 | Yaml | 7,461 | 28 | 14 | 352 |
-| Toml | 407 | 78 | 44 | 4 |
+| Toml | 417 | 78 | 48 | 4 |
 | Nix | 141 | 3 | 25 | 4 |
 | Ruby | 19 | 0 | 6 | 1 |
 
@@ -31,39 +31,39 @@ Total: **26,388** lines of code across **445** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.10.1` (2026-11-11)
-- **Last commit**: 2026-12-15
+- **Latest**: `2.0.0` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,083 · **Forks**: 39 · **Open issues**: 147 · **Contributors**: 14
+- **Stars**: 1,088 · **Forks**: 39 · **Open issues**: 148 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 223 · **Open PRs**: 2 · **Closed issues**: 145 · **Open issues**: 2 · **Commits**: 832
+- **Releases**: 76 · **Merged PRs**: 224 · **Open PRs**: 1 · **Closed issues**: 145 · **Open issues**: 3 · **Commits**: 836
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 22 | 2 | 5 | 1 | 17 |
-| last60d | 2026-10-16 | 3 | 34 | 2 | 13 | 2 | 40 |
-| 90d | 2026-09-16 | 5 | 42 | 2 | 19 | 2 | 55 |
-| last180d | 2026-06-18 | 13 | 75 | 2 | 28 | 2 | 135 |
-| 360d | 2025-12-20 | 71 | 219 | 2 | 139 | 2 | 557 |
-| last720d | 2024-12-25 | 75 | 223 | 2 | 145 | 2 | 832 |
+| 30d | 2026-11-16 | 1 | 23 | 1 | 5 | 2 | 21 |
+| last60d | 2026-10-17 | 4 | 35 | 1 | 13 | 3 | 44 |
+| 90d | 2026-09-17 | 6 | 43 | 1 | 18 | 3 | 59 |
+| last180d | 2026-06-19 | 14 | 75 | 1 | 27 | 3 | 139 |
+| 360d | 2025-12-21 | 69 | 216 | 1 | 135 | 3 | 561 |
+| last720d | 2024-12-26 | 76 | 224 | 1 | 145 | 3 | 836 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [eilmeldung-aarch64-apple-darwin-1.10.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/1.10.1/eilmeldung-aarch64-apple-darwin-1.10.1.tar.gz) | 10.7 MiB | `native/darwin/arm64` |
-| [eilmeldung-aarch64-unknown-linux-musl-1.10.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/1.10.1/eilmeldung-aarch64-unknown-linux-musl-1.10.1.tar.gz) | 12.3 MiB | `native/linux/arm64/musl` |
-| [eilmeldung-armv7-unknown-linux-musleabihf-1.10.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/1.10.1/eilmeldung-armv7-unknown-linux-musleabihf-1.10.1.tar.gz) | 12.0 MiB | `native/linux/arm/musl` |
-| [eilmeldung-x86_64-apple-darwin-1.10.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/1.10.1/eilmeldung-x86_64-apple-darwin-1.10.1.tar.gz) | 11.5 MiB | `native/darwin/x64` |
-| [eilmeldung-x86_64-pc-windows-msvc-1.10.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/1.10.1/eilmeldung-x86_64-pc-windows-msvc-1.10.1.tar.gz) | 12.1 MiB | `native/win/x64` |
-| [eilmeldung-x86_64-unknown-linux-musl-1.10.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/1.10.1/eilmeldung-x86_64-unknown-linux-musl-1.10.1.tar.gz) | 13.1 MiB | `native/linux/x64/musl` |
+| [eilmeldung-aarch64-apple-darwin-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-aarch64-apple-darwin-2.0.0.tar.gz) | 12.2 MiB | `native/darwin/arm64` |
+| [eilmeldung-aarch64-unknown-linux-musl-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-aarch64-unknown-linux-musl-2.0.0.tar.gz) | 13.6 MiB | `native/linux/arm64/musl` |
+| [eilmeldung-armv7-unknown-linux-musleabihf-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-armv7-unknown-linux-musleabihf-2.0.0.tar.gz) | 13.4 MiB | `native/linux/arm/musl` |
+| [eilmeldung-x86_64-apple-darwin-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-apple-darwin-2.0.0.tar.gz) | 13.1 MiB | `native/darwin/x64` |
+| [eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz) | 13.9 MiB | `native/win/x64` |
+| [eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz) | 14.5 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:48:39Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:02:31Z._
