@@ -37,22 +37,22 @@ Total: **26,618** lines of code across **446** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,088 · **Forks**: 39 · **Open issues**: 148 · **Contributors**: 14
+- **Stars**: 1,095 · **Forks**: 39 · **Open issues**: 148 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 224 · **Open PRs**: 1 · **Closed issues**: 145 · **Open issues**: 3 · **Commits**: 836
+- **Releases**: 76 · **Merged PRs**: 225 · **Open PRs**: 1 · **Closed issues**: 146 · **Open issues**: 2 · **Commits**: 837
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 23 | 1 | 5 | 2 | 21 |
-| last60d | 2026-10-17 | 4 | 35 | 1 | 13 | 3 | 44 |
-| 90d | 2026-09-17 | 6 | 43 | 1 | 18 | 3 | 59 |
-| last180d | 2026-06-19 | 14 | 75 | 1 | 27 | 3 | 139 |
-| 360d | 2025-12-21 | 69 | 216 | 1 | 135 | 3 | 561 |
-| last720d | 2024-12-26 | 76 | 224 | 1 | 145 | 3 | 836 |
+| 30d | 2026-11-17 | 1 | 22 | 1 | 6 | 1 | 22 |
+| last60d | 2026-10-18 | 4 | 36 | 1 | 14 | 2 | 45 |
+| 90d | 2026-09-18 | 6 | 43 | 1 | 19 | 2 | 60 |
+| last180d | 2026-06-20 | 14 | 76 | 1 | 28 | 2 | 140 |
+| 360d | 2025-12-22 | 67 | 214 | 1 | 136 | 2 | 562 |
+| last720d | 2024-12-27 | 76 | 225 | 1 | 146 | 2 | 837 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:02:31Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:04:15Z._
