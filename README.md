@@ -32,27 +32,27 @@ Total: **26,618** lines of code across **446** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.0.0` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,095 · **Forks**: 39 · **Open issues**: 148 · **Contributors**: 14
+- **Stars**: 1,097 · **Forks**: 39 · **Open issues**: 149 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 225 · **Open PRs**: 1 · **Closed issues**: 146 · **Open issues**: 2 · **Commits**: 837
+- **Releases**: 76 · **Merged PRs**: 225 · **Open PRs**: 1 · **Closed issues**: 148 · **Open issues**: 1 · **Commits**: 838
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 22 | 1 | 6 | 1 | 22 |
-| last60d | 2026-10-19 | 4 | 36 | 1 | 14 | 2 | 45 |
-| 90d | 2026-09-19 | 5 | 43 | 1 | 18 | 2 | 60 |
-| last180d | 2026-06-21 | 14 | 76 | 1 | 28 | 2 | 140 |
-| 360d | 2025-12-23 | 66 | 212 | 1 | 133 | 2 | 562 |
-| last720d | 2024-12-28 | 76 | 225 | 1 | 146 | 2 | 837 |
+| 30d | 2026-11-19 | 1 | 21 | 1 | 7 | 0 | 23 |
+| last60d | 2026-10-20 | 4 | 34 | 1 | 16 | 0 | 46 |
+| 90d | 2026-09-20 | 5 | 41 | 1 | 18 | 1 | 61 |
+| last180d | 2026-06-22 | 14 | 75 | 1 | 30 | 1 | 141 |
+| 360d | 2025-12-24 | 65 | 211 | 1 | 132 | 1 | 563 |
+| last720d | 2024-12-29 | 76 | 225 | 1 | 148 | 1 | 838 |
 
 ## Release assets
 
@@ -65,6 +65,15 @@ Total: **26,618** lines of code across **446** files in the top 5 languages.
 | [eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz) | 13.9 MiB | `native/win/x64` |
 | [eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz) | 14.5 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/eilmeldung). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.10.1` | ⚠️ outdated |
+| Void | `1.7.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eilmeldung` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +83,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:10:29Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:05:28Z._
