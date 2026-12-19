@@ -1,9 +1,31 @@
+- repo: scoop
+  subrepo: main
+  binname: eilmeldung
+  visiblename: eilmeldung
+  version: 2.0.0
+  origversion: null
+  status: newest
+  licenses:
+    - GPL-3.0-only
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: eilmeldung
+  binname: eilmeldung
+  visiblename: eilmeldung
+  version: 1.7.2
+  origversion: 1.7.2_1
+  status: outdated
+  summary: TUI RSS reader based on the news-flash library
+  maintainers:
+    - vitalik.kaplich@yandex.by
+  licenses:
+    - GPL-3.0-or-later
 - repo: aur
   srcname: eilmeldung
   binname: eilmeldung
   visiblename: eilmeldung
-  version: 1.10.1
-  origversion: 1.10.1-1
+  version: 2.0.0
+  origversion: 2.0.0-1
   status: newest
   summary: a TUI RSS reader based on the news-flash library
   maintainers:
@@ -14,8 +36,8 @@
   srcname: eilmeldung-bin
   binname: eilmeldung-bin
   visiblename: eilmeldung-bin
-  version: 1.10.1
-  origversion: 1.10.1-1
+  version: 2.0.0
+  origversion: 2.0.0-1
   status: newest
   summary: a TUI RSS reader based on the news-flash library
   maintainers:
@@ -39,7 +61,7 @@
   visiblename: eilmeldung
   version: 1.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Feature-rich TUI RSS reader based on the news-flash library
   maintainers:
     - christo-auer@github
@@ -51,7 +73,7 @@
   visiblename: eilmeldung
   version: 1.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Feature-rich TUI RSS reader based on the news-flash library
   maintainers:
     - christo-auer@github
@@ -88,31 +110,9 @@
   visiblename: news/eilmeldung
   version: 1.10.1
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI RSS reader based on the news-flash library
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
     - news
-- repo: scoop
-  subrepo: main
-  binname: eilmeldung
-  visiblename: eilmeldung
-  version: 1.10.1
-  origversion: null
-  status: newest
-  licenses:
-    - GPL-3.0-only
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: eilmeldung
-  binname: eilmeldung
-  visiblename: eilmeldung
-  version: 1.7.2
-  origversion: 1.7.2_1
-  status: outdated
-  summary: TUI RSS reader based on the news-flash library
-  maintainers:
-    - vitalik.kaplich@yandex.by
-  licenses:
-    - GPL-3.0-or-later
