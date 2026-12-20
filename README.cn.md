@@ -37,7 +37,7 @@ x install eilmeldung
 
 ## 流行度
 
-- **Star**: 1,097 · **Fork**: 39 · **开放 issue**: 149 · **贡献者**: 14
+- **Star**: 1,100 · **Fork**: 39 · **开放 issue**: 149 · **贡献者**: 14
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install eilmeldung
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 21 | 1 | 7 | 0 | 23 |
-| last60d | 2026-10-20 | 4 | 34 | 1 | 16 | 0 | 46 |
-| 90d | 2026-09-20 | 5 | 41 | 1 | 18 | 1 | 61 |
-| last180d | 2026-06-22 | 14 | 75 | 1 | 30 | 1 | 141 |
-| 360d | 2025-12-24 | 65 | 211 | 1 | 132 | 1 | 563 |
-| last720d | 2024-12-29 | 76 | 225 | 1 | 148 | 1 | 838 |
+| 30d | 2026-11-20 | 1 | 19 | 1 | 6 | 0 | 23 |
+| last60d | 2026-10-21 | 3 | 33 | 1 | 16 | 0 | 46 |
+| 90d | 2026-09-21 | 5 | 39 | 1 | 18 | 1 | 61 |
+| last180d | 2026-06-23 | 13 | 75 | 1 | 30 | 1 | 141 |
+| 360d | 2025-12-25 | 64 | 210 | 1 | 131 | 1 | 563 |
+| last720d | 2024-12-30 | 76 | 225 | 1 | 148 | 1 | 838 |
 
 ## Release 资产
 
@@ -65,15 +65,6 @@ x install eilmeldung
 | [eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz) | 13.9 MiB | `native/win/x64` |
 | [eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz) | 14.5 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/eilmeldung) 上共有 **10** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.10.1` | ⚠️ outdated |
-| Void | `1.7.2` | ⚠️ outdated |
-
 ## 改进这些数据
 
 eilmeldung 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `eilmeldung` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +74,4 @@ eilmeldung 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:05:29Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T04:53:30Z._
