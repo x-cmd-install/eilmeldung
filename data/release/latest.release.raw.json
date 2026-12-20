@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 12832378,
       "digest": "sha256:4419f95dd46054a4394c9436c0a7fdf7c75379df63dbc6bd85153e40a4b8fd3e",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-16T07:19:32Z",
       "updated_at": "2026-12-16T07:19:33Z",
       "browser_download_url": "https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-aarch64-apple-darwin-2.0.0.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 14569690,
       "digest": "sha256:a3f707714846a5f4872cbc2db51f95c426115812392ad7f543f1a7d597a8047b",
-      "download_count": 56,
+      "download_count": 83,
       "created_at": "2026-12-16T07:19:32Z",
       "updated_at": "2026-12-16T07:19:33Z",
       "browser_download_url": "https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-pc-windows-msvc-2.0.0.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15191961,
       "digest": "sha256:ad2aa12b72d2b726a8112cded509ac3a61e1e60731066bb10144ec0b5ad1e94f",
-      "download_count": 127,
+      "download_count": 138,
       "created_at": "2026-12-16T07:19:32Z",
       "updated_at": "2026-12-16T07:19:33Z",
       "browser_download_url": "https://github.com/christo-auer/eilmeldung/releases/download/2.0.0/eilmeldung-x86_64-unknown-linux-musl-2.0.0.tar.gz"
