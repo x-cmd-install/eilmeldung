@@ -14,11 +14,11 @@ x install eilmeldung
 
 ## Code insight
 
-Total: **26,802** lines of code across **446** files in the top 5 languages.
+Total: **26,851** lines of code across **446** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,751 | 288 | 2,814 | 85 |
+| Rust | 18,800 | 288 | 2,817 | 85 |
 | Yaml | 7,461 | 28 | 14 | 352 |
 | Toml | 417 | 78 | 48 | 4 |
 | Nix | 141 | 3 | 25 | 4 |
@@ -37,22 +37,22 @@ Total: **26,802** lines of code across **446** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,100 · **Forks**: 40 · **Open issues**: 151 · **Contributors**: 14
+- **Stars**: 1,101 · **Forks**: 40 · **Open issues**: 151 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 227 · **Open PRs**: 2 · **Closed issues**: 149 · **Open issues**: 2 · **Commits**: 840
+- **Releases**: 76 · **Merged PRs**: 228 · **Open PRs**: 2 · **Closed issues**: 149 · **Open issues**: 2 · **Commits**: 842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 20 | 2 | 6 | 1 | 22 |
-| last60d | 2026-10-22 | 3 | 35 | 2 | 14 | 1 | 47 |
-| 90d | 2026-09-22 | 5 | 41 | 2 | 19 | 2 | 57 |
-| last180d | 2026-06-24 | 13 | 77 | 2 | 31 | 2 | 143 |
-| 360d | 2025-12-26 | 63 | 211 | 2 | 131 | 2 | 510 |
-| last720d | 2024-12-31 | 76 | 227 | 2 | 149 | 2 | 840 |
+| 30d | 2026-11-22 | 1 | 20 | 2 | 6 | 1 | 24 |
+| last60d | 2026-10-23 | 3 | 36 | 2 | 14 | 1 | 49 |
+| 90d | 2026-09-23 | 5 | 42 | 2 | 19 | 2 | 59 |
+| last180d | 2026-06-25 | 13 | 78 | 2 | 31 | 2 | 145 |
+| 360d | 2025-12-27 | 62 | 210 | 2 | 129 | 2 | 512 |
+| last720d | 2025-01-01 | 76 | 228 | 2 | 149 | 2 | 842 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:58Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:46:42Z._
