@@ -14,11 +14,11 @@ x install eilmeldung
 
 ## Code insight
 
-Total: **26,851** lines of code across **446** files in the top 5 languages.
+Total: **26,996** lines of code across **447** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,800 | 288 | 2,817 | 85 |
+| Rust | 18,945 | 289 | 2,839 | 86 |
 | Yaml | 7,461 | 28 | 14 | 352 |
 | Toml | 417 | 78 | 48 | 4 |
 | Nix | 141 | 3 | 25 | 4 |
@@ -32,27 +32,27 @@ Total: **26,851** lines of code across **446** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.0.0` (2026-12-16)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,101 · **Forks**: 40 · **Open issues**: 151 · **Contributors**: 14
+- **Stars**: 1,102 · **Forks**: 40 · **Open issues**: 151 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 228 · **Open PRs**: 2 · **Closed issues**: 149 · **Open issues**: 2 · **Commits**: 842
+- **Releases**: 76 · **Merged PRs**: 230 · **Open PRs**: 1 · **Closed issues**: 150 · **Open issues**: 1 · **Commits**: 844
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 20 | 2 | 6 | 1 | 24 |
-| last60d | 2026-10-23 | 3 | 36 | 2 | 14 | 1 | 49 |
-| 90d | 2026-09-23 | 5 | 42 | 2 | 19 | 2 | 59 |
-| last180d | 2026-06-25 | 13 | 78 | 2 | 31 | 2 | 145 |
-| 360d | 2025-12-27 | 62 | 210 | 2 | 129 | 2 | 512 |
-| last720d | 2025-01-01 | 76 | 228 | 2 | 149 | 2 | 842 |
+| 30d | 2026-11-23 | 1 | 22 | 1 | 7 | 0 | 26 |
+| last60d | 2026-10-24 | 3 | 38 | 1 | 15 | 0 | 51 |
+| 90d | 2026-09-24 | 4 | 44 | 1 | 20 | 1 | 61 |
+| last180d | 2026-06-26 | 13 | 80 | 1 | 32 | 1 | 147 |
+| 360d | 2025-12-28 | 61 | 209 | 1 | 125 | 1 | 514 |
+| last720d | 2025-01-02 | 76 | 230 | 1 | 150 | 1 | 844 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:46:42Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:29Z._
