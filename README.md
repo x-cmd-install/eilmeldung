@@ -32,27 +32,27 @@ Total: **26,996** lines of code across **447** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.0.0` (2026-12-16)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,102 · **Forks**: 40 · **Open issues**: 151 · **Contributors**: 14
+- **Stars**: 1,103 · **Forks**: 41 · **Open issues**: 151 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 230 · **Open PRs**: 1 · **Closed issues**: 150 · **Open issues**: 1 · **Commits**: 844
+- **Releases**: 76 · **Merged PRs**: 230 · **Open PRs**: 3 · **Closed issues**: 150 · **Open issues**: 1 · **Commits**: 846
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 22 | 1 | 7 | 0 | 26 |
-| last60d | 2026-10-24 | 3 | 38 | 1 | 15 | 0 | 51 |
-| 90d | 2026-09-24 | 4 | 44 | 1 | 20 | 1 | 61 |
-| last180d | 2026-06-26 | 13 | 80 | 1 | 32 | 1 | 147 |
-| 360d | 2025-12-28 | 61 | 209 | 1 | 125 | 1 | 514 |
-| last720d | 2025-01-02 | 76 | 230 | 1 | 150 | 1 | 844 |
+| 30d | 2026-11-24 | 1 | 22 | 3 | 7 | 0 | 28 |
+| last60d | 2026-10-25 | 3 | 38 | 3 | 15 | 0 | 53 |
+| 90d | 2026-09-25 | 4 | 44 | 3 | 20 | 1 | 63 |
+| last180d | 2026-06-27 | 13 | 80 | 3 | 32 | 1 | 149 |
+| 360d | 2025-12-29 | 60 | 205 | 3 | 122 | 1 | 516 |
+| last720d | 2025-01-03 | 76 | 230 | 3 | 150 | 1 | 846 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:29Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:10:04Z._
