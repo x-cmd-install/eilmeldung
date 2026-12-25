@@ -1,0 +1,138 @@
+about:
+  description: "hand-made terminal RSS reader supporting many RSS providers, written in rust with love"
+  license: GPL-3.0
+  homepage: 
+  head: c9ac4e7
+  archived: false
+  latestVersion: "2.0.1"
+  latestRelease: "2.0.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T05:54:19Z
+timeline:
+  created: 2025-12-14
+  lastCommit: 2026-12-24
+  lastVersion: 2026-12-24
+  lastRelease: 2026-12-24
+  lastPrerelease: 
+popularity:
+  star: 1103
+  watcher: 1
+  fork: 41
+  release: 77
+  contributor: 15
+  pullRequest: 237
+  issue: 151
+language:
+  Rust: 722856
+  Nix: 4346
+  Ruby: 690
+  Shell: 621
+totalBytes: 728513
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 2
+    mergedPR: 24
+    openPR: 1
+    closedIssue: 7
+    openIssue: 0
+    commit: 33
+  last60d:
+    since: 2026-10-26
+    release: 4
+    mergedPR: 40
+    openPR: 1
+    closedIssue: 15
+    openIssue: 0
+    commit: 58
+  last90d:
+    since: 2026-09-26
+    release: 5
+    mergedPR: 46
+    openPR: 1
+    closedIssue: 20
+    openIssue: 1
+    commit: 68
+  last180d:
+    since: 2026-06-28
+    release: 14
+    mergedPR: 82
+    openPR: 1
+    closedIssue: 32
+    openIssue: 1
+    commit: 154
+  last360d:
+    since: 2025-12-30
+    release: 61
+    mergedPR: 206
+    openPR: 1
+    closedIssue: 120
+    openIssue: 1
+    commit: 521
+  last720d:
+    since: 2025-01-04
+    release: 77
+    mergedPR: 232
+    openPR: 1
+    closedIssue: 150
+    openIssue: 1
+    commit: 851
+total:
+  release: 77
+  mergedPR: 232
+  openPR: 1
+  closedIssue: 150
+  openIssue: 1
+  commit: 851
+---
+path: /home/runner/.x-repo/github.com/christo-auer/eilmeldung
+collectedAt: 2026-12-25T05:54:23Z
+loc:
+  Rust:
+    code: 18968
+    comments: 289
+    blanks: 2842
+    files: 86
+  Yaml:
+    code: 7461
+    comments: 28
+    blanks: 14
+    files: 352
+  Toml:
+    code: 417
+    comments: 78
+    blanks: 48
+    files: 4
+  Nix:
+    code: 141
+    comments: 3
+    blanks: 25
+    files: 4
+  Ruby:
+    code: 19
+    comments: 0
+    blanks: 6
+    files: 1
+  Sh:
+    code: 13
+    comments: 2
+    blanks: 8
+    files: 2
+  Markdown:
+    code: 0
+    comments: 3014
+    blanks: 1252
+    files: 15
+  Text:
+    code: 0
+    comments: 39
+    blanks: 10
+    files: 1
+total:
+  code: 27480
+  comments: 3515
+  blanks: 4243
+  files: 465
+---
+
+---
