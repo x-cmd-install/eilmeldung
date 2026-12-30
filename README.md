@@ -14,14 +14,14 @@ x install eilmeldung
 
 ## Code insight
 
-Total: **27,051** lines of code across **447** files in the top 5 languages.
+Total: **26,369** lines of code across **443** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 19,000 | 290 | 2,844 | 86 |
+| Rust | 18,381 | 286 | 2,776 | 85 |
 | Yaml | 7,461 | 28 | 14 | 352 |
-| Toml | 417 | 78 | 48 | 4 |
-| Nix | 141 | 3 | 25 | 4 |
+| Toml | 422 | 80 | 50 | 4 |
+| Nix | 73 | 1 | 10 | 1 |
 | Ruby | 19 | 0 | 6 | 1 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **27,051** lines of code across **447** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.0.1` (2026-12-24)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,103 · **Forks**: 41 · **Open issues**: 153 · **Contributors**: 15
+- **Stars**: 1,104 · **Forks**: 41 · **Open issues**: 153 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 237 · **Open PRs**: 2 · **Closed issues**: 151 · **Open issues**: 2 · **Commits**: 857
+- **Releases**: 77 · **Merged PRs**: 241 · **Open PRs**: 1 · **Closed issues**: 151 · **Open issues**: 2 · **Commits**: 862
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 26 | 2 | 8 | 1 | 33 |
-| last60d | 2026-10-30 | 3 | 43 | 2 | 16 | 1 | 58 |
-| 90d | 2026-09-30 | 5 | 50 | 2 | 21 | 2 | 72 |
-| last180d | 2026-07-02 | 14 | 87 | 2 | 33 | 2 | 160 |
-| 360d | 2026-01-03 | 58 | 209 | 2 | 121 | 2 | 486 |
-| last720d | 2025-01-08 | 77 | 237 | 2 | 151 | 2 | 857 |
+| 30d | 2026-11-30 | 2 | 29 | 1 | 8 | 1 | 38 |
+| last60d | 2026-10-31 | 3 | 47 | 1 | 16 | 1 | 63 |
+| 90d | 2026-10-01 | 5 | 54 | 1 | 21 | 2 | 77 |
+| last180d | 2026-07-03 | 14 | 91 | 1 | 33 | 2 | 165 |
+| 360d | 2026-01-04 | 56 | 213 | 1 | 120 | 2 | 491 |
+| last720d | 2025-01-09 | 77 | 241 | 1 | 151 | 2 | 862 |
 
 ## Release assets
 
@@ -65,15 +65,6 @@ Total: **27,051** lines of code across **447** files in the top 5 languages.
 | [eilmeldung-x86_64-pc-windows-msvc-2.0.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.1/eilmeldung-x86_64-pc-windows-msvc-2.0.1.tar.gz) | 13.9 MiB | `native/win/x64` |
 | [eilmeldung-x86_64-unknown-linux-musl-2.0.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.1/eilmeldung-x86_64-unknown-linux-musl-2.0.1.tar.gz) | 14.5 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/eilmeldung). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.10.1` | ⚠️ outdated |
-| Void | `1.7.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eilmeldung` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:04:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:22Z._
