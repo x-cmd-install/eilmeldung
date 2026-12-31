@@ -37,7 +37,7 @@ Total: **26,369** lines of code across **443** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,104 · **Forks**: 41 · **Open issues**: 153 · **Contributors**: 15
+- **Stars**: 1,105 · **Forks**: 41 · **Open issues**: 153 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **26,369** lines of code across **443** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 29 | 1 | 8 | 1 | 38 |
-| last60d | 2026-10-31 | 3 | 47 | 1 | 16 | 1 | 63 |
-| 90d | 2026-10-01 | 5 | 54 | 1 | 21 | 2 | 77 |
-| last180d | 2026-07-03 | 14 | 91 | 1 | 33 | 2 | 165 |
-| 360d | 2026-01-04 | 56 | 213 | 1 | 120 | 2 | 491 |
-| last720d | 2025-01-09 | 77 | 241 | 1 | 151 | 2 | 862 |
+| 30d | 2026-12-01 | 2 | 29 | 1 | 8 | 1 | 38 |
+| last60d | 2026-11-01 | 3 | 47 | 1 | 16 | 1 | 63 |
+| 90d | 2026-10-02 | 5 | 54 | 1 | 21 | 2 | 77 |
+| last180d | 2026-07-04 | 14 | 91 | 1 | 33 | 2 | 165 |
+| 360d | 2026-01-05 | 56 | 211 | 1 | 119 | 2 | 491 |
+| last720d | 2025-01-10 | 77 | 241 | 1 | 151 | 2 | 862 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:22Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:15:56Z._
