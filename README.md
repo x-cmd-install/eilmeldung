@@ -47,12 +47,12 @@ Total: **26,369** lines of code across **443** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 28 | 2 | 8 | 1 | 38 |
-| last60d | 2026-11-02 | 3 | 47 | 2 | 16 | 1 | 63 |
-| 90d | 2026-10-03 | 5 | 53 | 2 | 20 | 2 | 77 |
-| last180d | 2026-07-05 | 14 | 91 | 2 | 33 | 2 | 165 |
-| 360d | 2026-01-06 | 54 | 208 | 2 | 118 | 2 | 491 |
-| last720d | 2025-01-11 | 77 | 241 | 2 | 151 | 2 | 862 |
+| 30d | 2026-12-03 | 2 | 26 | 2 | 8 | 1 | 38 |
+| last60d | 2026-11-03 | 3 | 47 | 2 | 15 | 1 | 63 |
+| 90d | 2026-10-04 | 5 | 53 | 2 | 20 | 2 | 77 |
+| last180d | 2026-07-06 | 14 | 91 | 2 | 33 | 2 | 165 |
+| 360d | 2026-01-07 | 53 | 204 | 2 | 115 | 2 | 491 |
+| last720d | 2025-01-12 | 77 | 241 | 2 | 151 | 2 | 862 |
 
 ## Release assets
 
@@ -65,15 +65,6 @@ Total: **26,369** lines of code across **443** files in the top 5 languages.
 | [eilmeldung-x86_64-pc-windows-msvc-2.0.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.1/eilmeldung-x86_64-pc-windows-msvc-2.0.1.tar.gz) | 13.9 MiB | `native/win/x64` |
 | [eilmeldung-x86_64-unknown-linux-musl-2.0.1.tar.gz](https://github.com/christo-auer/eilmeldung/releases/download/2.0.1/eilmeldung-x86_64-unknown-linux-musl-2.0.1.tar.gz) | 14.5 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/eilmeldung). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `2.0.1` | ✅ latest |
-| Void | `1.7.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eilmeldung` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +74,4 @@ Install metadata for eilmeldung lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:13Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:58:10Z._
